@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220">
+  <rect x="1" y="1" width="598" height="218" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M200 25v170M400 25v170" stroke="#8b949e" stroke-width="2"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="100" y="78" fill="#70a5fd" font-size="32" font-weight="700">147</text>
+    <text x="100" y="112" fill="#c9d1d9" font-size="15">Total Contributions</text>
+    <text x="100" y="143" fill="#39d3c4" font-size="13">Jul 18 – Present</text>
+
+    <circle cx="300" cy="70" r="36" fill="none" stroke="#70a5fd" stroke-width="6"/>
+    <path d="M300 29c-9 10-9 15 0 20 9-5 9-10 0-20z" fill="#70a5fd"/>
+    <text x="300" y="80" fill="#c9a0ff" font-size="26" font-weight="700">0</text>
+    <text x="300" y="126" fill="#c9a0ff" font-size="15" font-weight="700">Current Streak</text>
+    <text x="300" y="153" fill="#39d3c4" font-size="13">—</text>
+
+    <text x="500" y="78" fill="#70a5fd" font-size="32" font-weight="700">2</text>
+    <text x="500" y="112" fill="#c9d1d9" font-size="15">Longest Streak</text>
+    <text x="500" y="143" fill="#39d3c4" font-size="13">Sep 3 – Sep 4</text>
+  </g>
+</svg>
